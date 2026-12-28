@@ -1,14 +1,10 @@
-package com.ayub.khosa.googlebooksapplication.feature
+package com.ayub.khosa.googlebooksapplication.feature.posts
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.ayub.khosa.googlebooksapplication.api.Post
 import com.ayub.khosa.googlebooksapplication.api.RetrofitClient
 import com.ayub.khosa.googlebooksapplication.utils.PrintLogs
 import kotlinx.coroutines.launch
-import retrofit2.Call
-import retrofit2.Callback
-import retrofit2.Response
 
 class MainScreenViewModel : ViewModel() {
 
@@ -24,6 +20,8 @@ class MainScreenViewModel : ViewModel() {
                     PrintLogs.printInfo("Post -> "+post.title)
 
                 }
+
+
 
 
 

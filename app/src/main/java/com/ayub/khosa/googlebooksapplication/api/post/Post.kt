@@ -1,4 +1,4 @@
-package com.ayub.khosa.googlebooksapplication.api
+package com.ayub.khosa.googlebooksapplication.api.post
 
 data class Post(
     val id: Int,
