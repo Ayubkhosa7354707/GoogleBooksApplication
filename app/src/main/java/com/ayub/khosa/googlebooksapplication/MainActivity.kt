@@ -11,17 +11,26 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.ayub.khosa.googlebooksapplication.feature.MainScreen
+import com.ayub.khosa.googlebooksapplication.feature.MainScreenViewModel
 import com.ayub.khosa.googlebooksapplication.ui.theme.GoogleBooksApplicationTheme
 
 class MainActivity : ComponentActivity() {
+
+    private var mainScreenViewModel: MainScreenViewModel = MainScreenViewModel()
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
             GoogleBooksApplicationTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "GoogleBooksApplication",
+//                    Greeting(
+//                        name = "GoogleBooksApplication",
+//                        modifier = Modifier.padding(innerPadding)
+//                    )
+
+                    MainScreen(
+                        mainScreenViewModel,
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
